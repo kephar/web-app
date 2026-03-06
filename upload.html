@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes Share Upload</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <header>Students Notes Sharing System</header>
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="register.html">REGISTER</a>
+        <a href="login.html">LOGIN</a>
+        <a href="upload.html">UPLOAD NOTES</a>
+        <a href="notes.html">VIEW NOTES</a>
+    </nav>
+
+
+   
+
+
+
+
+<form id="uploadForm" action="upload.php" method="POST" enctype="multipart/form-data">
+<h2>Upload Study Notes</h2>
+<label>Title of Notes</label>
+<input type="text" name="title" placeholder="Enter title" required>
+
+
+<label>Course</label>
+<select name="course" class="course" required>
+
+<option value="">Select Course</option>
+<option value="Database Systems">Database Systems</option>
+<option value="Web Development">Web Development</option>
+<option value="Computer Networks">Computer Networks</option>
+<option value="Operating Systems">Operating Systems</option>
+<option value="Software Engineering">Software Engineering</option>
+
+</select>
+
+
+<label class="des">Description</label>
+<textarea name="description" placeholder="Enter description"></textarea>
+
+
+<label>Uploaded By</label>
+<input type="text" name="uploaded_by" placeholder="Enter name or registration number" required>
+
+
+
+
+
+<!--or<br>
+<h2>Click to Choose File</h2>
+</div>
+
+<input type="file" name="file" id="fileInput" hidden required>
+
+<div class="file-preview" id="filePreview"></div>
+-->
+
+    <input type="file" id="fileInput" name="file" accept=".pdf,.doc,.docx,.ppt,.pptx" required>
+<div class="drop-area" id="dropArea">
+<h2>Drag & Drop File Here</h2><br>
+<button type="submit">Upload Notes</button>
+
+<button type="reset">Clear Form</button>
+</form>
+
+</div>
+
+
+ <footer>
+<p>© 2026 Student Notes Sharing System</p>
+<p>Email: Notesshare@gmail.com</p>
+<p>Phone: +254 700 000 000</p>
+<p>@kepharmanthi</p>
+<p>#noteshare</p>
+</footer>
+
+</body>
+<script src="script.js"></script>
+</html>
